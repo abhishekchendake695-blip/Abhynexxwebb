@@ -1,33 +1,11 @@
-/* ABHYNEXX TECH identity mark — drawn as vector so it scales, reverses and
-   recolours cleanly. Reads as an "A" (ascending signal) with a detached
-   nexus node acting as the crossbar. */
+/* ABHYNEXX TECH split "A" mark. */
 
 export function Mark({ size = 36, className = "" }: { size?: number; className?: string }) {
   return (
-    <svg
-      width={size}
-      height={size}
-      viewBox="0 0 48 48"
-      role="img"
-      aria-label="ABHYNEXX TECH"
-      className={className}
-    >
-      <defs>
-        <linearGradient id="anx-g" x1="0" y1="0" x2="1" y2="1">
-          <stop offset="0%" stopColor="#d9b56a" />
-          <stop offset="55%" stopColor="#8a6a2a" />
-          <stop offset="100%" stopColor="#8b5cf6" />
-        </linearGradient>
-      </defs>
-      {/* ascending chevron: the A */}
-      <path
-        d="M4.5 43.5 L23.2 4.6 C23.6 3.8 24.7 3.8 25.1 4.6 L43.8 43.5 H34.6 L24.1 21.2 L13.7 43.5 Z"
-        fill="url(#anx-g)"
-      />
-      {/* detached nexus node — the crossbar */}
-      <rect x="18.4" y="27.4" width="11.4" height="5.4" rx="1.1" fill="currentColor" />
-      {/* signal dot above the apex */}
-      <circle cx="24.15" cy="30.9" r="1.9" fill="#8b5cf6" />
+    <svg width={size} height={size} viewBox="0 0 64 64" role="img" aria-label="ABHYNEXX TECH" className={`split ${className}`}>
+      {/* an "A" cut into two halves that part and rejoin */}
+      <path className="split-l" fill="var(--c-blue)" d="M3 58 27 6h8v14L22 49l-4 9z" />
+      <path className="split-r" fill="currentColor" d="M38 6l23 52H46l-4-10H27l4-10h7l-3-8V6z" />
     </svg>
   );
 }
