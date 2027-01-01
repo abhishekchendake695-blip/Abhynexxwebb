@@ -426,3 +426,36 @@ main img, header img { filter: saturate(0.9) contrast(1.05); }
 .tile img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.5s; }
 .tile:hover img { transform: scale(1.05); }
 .tile span { position: absolute; inset: auto 0 0; padding: 48px 18px 16px; color: #fff; font-weight: 600; background: linear-gradient(transparent, rgba(0, 0, 0, 0.82)); }
+
+/* ---------- Midnight aurora ---------- */
+[data-theme="light"] { --c-void: #faf8ff; --c-panel: #ffffff; --c-elev: #ffffff; --c-line: #e7e0f5; --c-line-strong: #cfc4ea; --c-blue: #5a2fd6; --c-blue-soft: #6b35d9; --c-blue-deep: #3a1a96; --c-violet: #c2410c; --c-glow: rgba(109, 61, 240, 0.12); }
+[data-theme="dark"], [data-theme="amoled"] { --c-blue: #6d3df0; --c-blue-soft: #c4a8ff; --c-blue-deep: #3d1f99; --c-violet: #ff9a5c; --c-glow: rgba(140, 90, 255, 0.2); }
+[data-theme="dark"] { --c-void: #0b0714; --c-panel: #120d1f; --c-elev: #181128; --c-line: #2a2140; }
+[data-theme="amoled"] { --c-void: #000000; --c-panel: #0a0712; --c-elev: #100b1c; --c-line: #221a36; }
+
+/* Hero: aurora light in place of the photo */
+section.isolate > div.absolute > img { display: none; }
+section.isolate > div.absolute:first-child { background: radial-gradient(55% 45% at 90% 8%, rgba(255, 140, 90, 0.34), transparent), radial-gradient(60% 55% at 75% 45%, rgba(190, 70, 210, 0.26), transparent), radial-gradient(70% 55% at 10% 100%, rgba(95, 70, 255, 0.34), transparent); }
+main h1 > span { background-image: linear-gradient(95deg, #7c4dff, #d9468f 55%, #ea6a2a); }
+[data-theme="dark"] main h1 > span, [data-theme="amoled"] main h1 > span { background-image: linear-gradient(95deg, #a98bff, #ff7ac0 55%, #ffae6b); }
+
+main section:nth-of-type(even):not(.isolate) { background-image: radial-gradient(45% 40% at 100% 0%, var(--c-glow), transparent), radial-gradient(40% 35% at 0% 100%, var(--c-glow), transparent); }
+
+/* Glass cards and pill buttons */
+.gap-px > * { background-image: linear-gradient(160deg, color-mix(in srgb, var(--c-blue) 10%, transparent), transparent 55%); }
+.gap-px > *:hover { border-color: #a96bff; box-shadow: 0 18px 50px -20px rgba(150, 80, 255, 0.55); }
+.key { border-radius: 999px; }
+.key-primary { background: linear-gradient(95deg, #5b35e8, #8b35d6); color: #fff; box-shadow: 0 10px 30px -10px rgba(124, 77, 255, 0.8); }
+.tile { border: 1px solid var(--c-line); }
+
+.glow-panel { margin: 24px 12px; padding: 56px 20px 24px; border-radius: 28px; text-align: center; color: #fff; background: radial-gradient(60% 60% at 50% 100%, #3b1a78, transparent), #0b0714; border: 1px solid #2a2140; overflow: hidden; }
+.glow-panel h2 { font-size: clamp(1.8rem, 5vw, 3.4rem); line-height: 1.15; }
+.glow-panel h2 span { display: block; background: linear-gradient(95deg, #a98bff, #ff7ac0, #ffae6b); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.glow-panel svg { display: block; width: 100%; max-width: 900px; margin: 16px auto 0; }
+.glow-panel ol { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; list-style: none; padding: 0; margin: 20px 0 0; }
+.glow-panel li { border: 1px solid #ffffff2e; background: #ffffff0f; border-radius: 999px; padding: 8px 16px; font-size: 0.85rem; }
+.intro { background: radial-gradient(60% 45% at 50% 42%, #2c1466, #000 70%); }
+.intro .split path { fill: #a98bff; }
+.intro .split .split-r { fill: #fff; }
+.intro-line { background: linear-gradient(90deg, #a98bff, #ff9a5c); }
+.intro-name small { color: #ffae6b; }

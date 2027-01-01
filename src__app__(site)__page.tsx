@@ -1,3 +1,4 @@
+import { GlowArt } from "@/components/home/GlowArt";
 import { PhotoStory } from "@/components/home/PhotoStory";
 import type { Metadata } from "next";
 import { Hero } from "@/components/home/Hero";
@@ -25,7 +26,7 @@ export default function HomePage() {
     <>
       <JsonLd data={ORG_SCHEMA} />
       <Hero />
-      <img src="/visuals/dashboard.svg" alt="" className="mx-auto w-full max-w-[1560px] px-5 py-10 sm:px-8 lg:px-12" />
+      <GlowArt />
       <PhotoStory />
       <HomeBody />
     </>
