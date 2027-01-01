@@ -1,13 +1,7 @@
+import { headerPhoto } from "@/lib/photos";
 import Link from "next/link";
 import { ChevronRight, ArrowUpRight } from "lucide-react";
 import { Reveal } from "./Reveal";
-
-function visual(label: string) {
-  if (/product|pricing|case|portfolio/i.test(label)) return "dashboard";
-  if (/doc|career|intern|blog/i.test(label)) return "code";
-  if (/service|privacy|terms/i.test(label)) return "cloud";
-  return "network";
-}
 
 export function PageHeader({
   index,
@@ -74,7 +68,7 @@ export function PageHeader({
           {aside && <div className="lg:justify-self-end">{aside}</div>}
         </div>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`/visuals/${visual(label)}.svg`} alt="" className="mt-10 aspect-[2.2] w-full rounded-2xl object-cover lg:aspect-[3.6]" />
+        <img src={headerPhoto(label)} alt="" className="mt-10 aspect-[2.2] w-full rounded-2xl object-cover lg:aspect-[3.6]" />
       </div>
     </header>
   );
