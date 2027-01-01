@@ -43,7 +43,7 @@ export function ContactBand({
                   Start an enquiry <ArrowRight size={14} />
                 </Link>
                 <Link href="/faq" className="key">
-                  <BookOpen size={13} /> Read the docs
+                  <BookOpen size={13} /> Read the FAQ
                 </Link>
               </div>
             </Reveal>
@@ -55,7 +55,7 @@ export function ContactBand({
                 ["Response", "≤ 2 business days"],
                 ["Discovery", "1–2 week sprint"],
                 ["Engagement", "Fixed price or squad"],
-                ["Handover", "Source + docs + runbooks"],
+                ["Handover", "Source code + handover notes"],
               ].map(([k, v]) => (
                 <div key={k} className="bg-panel px-5 py-4">
                   <dt className="legend">{k}</dt>

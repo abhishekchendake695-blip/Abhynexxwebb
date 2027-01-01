@@ -1,3 +1,4 @@
+import { Products, Stack, Steps, Industries } from "@/components/home/Explore";
 import Link from "next/link";
 import { Section } from "@/components/site/Section";
 import { Reveal } from "@/components/site/Reveal";
@@ -118,37 +119,8 @@ export async function HomeBody() {
         lede="Each product sells separately and shares identity, data and billing with the rest of the suite."
         wide
       >
-        <div className="grid gap-px border border-line bg-line md:grid-cols-2 xl:grid-cols-3">
-          {PRODUCTS.map((p, i) => (
-            <Reveal key={p.slug} delay={(i % 6) * 0.04} className="bg-panel p-7">
-              <div className="flex items-center justify-between gap-3">
-                <span className="legend">{p.category}</span>
-                <span
-                  className={`border px-2 py-0.5 font-mono text-[0.58rem] uppercase tracking-[0.16em] ${
-                    p.status === "Live"
-                      ? "border-good/40 text-good"
-                      : "border-amber/40 text-amber"
-                  }`}
-                >
-                  {p.status}
-                </span>
-              </div>
-              <h3 className="font-display mt-5 text-xl font-semibold text-ink">{p.name}</h3>
-              <p className="mt-3 text-sm leading-relaxed text-mute">{p.summary}</p>
-              <ul className="mt-5 space-y-2">
-                {p.features.slice(0, 3).map((f) => (
-                  <li key={f} className="flex items-start gap-2 text-[0.82rem] text-dim">
-                    <Check size={13} className="mt-0.5 shrink-0 text-blue-soft" /> {f}
-                  </li>
-                ))}
-              </ul>
-            </Reveal>
-          ))}
-        </div>
-        <Reveal className="mt-8">
-          <Link href="/products" className="key">Product catalogue <ArrowUpRight size={13} /></Link>
-        </Reveal>
-      </Section>
+        <Products />
+        </Section>
 
       {/* 04 — AI ecosystem */}
       <Section index="04" label="AI ecosystem" wide>
@@ -255,22 +227,8 @@ export async function HomeBody() {
 
       {/* 07 — technology stack */}
       <Section index="07" label="Technology stack" title="The stack we hold ourselves to." wide>
-        <div className="grid gap-px border border-line bg-line md:grid-cols-2 xl:grid-cols-5">
-          {TECH_STACK.map((g) => (
-            <Reveal key={g.group} className="bg-panel p-6">
-              <h3 className="legend legend-live">{g.group}</h3>
-              <ul className="mt-4 space-y-2">
-                {g.items.map((i) => (
-                  <li key={i} className="flex items-center gap-2 text-[0.84rem] text-mute">
-                    <span className="h-1 w-1 shrink-0 bg-blue" />
-                    {i}
-                  </li>
-                ))}
-              </ul>
-            </Reveal>
-          ))}
-        </div>
-      </Section>
+        <Stack />
+        </Section>
 
       {/* 08 — methodology */}
       <Section
@@ -279,31 +237,13 @@ export async function HomeBody() {
         title="How the work runs."
         lede="Eight stages, one cadence: a working increment every two weeks and a written status you can read in ninety seconds."
       >
-        <ol className="grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-4">
-          {METHODOLOGY.map((m) => (
-            <Reveal key={m.step} className="bg-panel p-6">
-              <span className="legend legend-live">{m.step}</span>
-              <h3 className="font-display mt-3 text-[1rem] font-semibold text-ink">{m.name}</h3>
-              <p className="mt-2 text-[0.84rem] leading-relaxed text-mute">{m.detail}</p>
-            </Reveal>
-          ))}
-        </ol>
-      </Section>
+        <Steps />
+        </Section>
 
       {/* 09 — industries */}
       <Section index="09" label="Industries" title="Where the systems run." wide>
-        <div className="grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5">
-          {INDUSTRIES.map((ind) => (
-            <Reveal key={ind.slug} className="bg-panel p-5">
-              <h3 className="font-display text-[0.92rem] font-semibold text-ink">{ind.name}</h3>
-              <p className="mt-2 text-[0.8rem] leading-relaxed text-mute">{ind.note}</p>
-            </Reveal>
-          ))}
-        </div>
-        <Reveal className="mt-8">
-          <Link href="/industries" className="key">Industry practice <ArrowUpRight size={13} /></Link>
-        </Reveal>
-      </Section>
+        <Industries />
+        </Section>
 
       {/* 10 — advantages */}
       <Section index="10" label="Why ABHYNEXX" title="Six commitments we sign up to." wide>

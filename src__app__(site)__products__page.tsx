@@ -44,13 +44,7 @@ export default function ProductsPage() {
             <Reveal key={p.slug} delay={(i % 6) * 0.04} className="flex flex-col bg-panel p-7">
               <div className="flex items-center justify-between gap-3">
                 <span className="legend legend-live">{String(i + 1).padStart(2, "0")}</span>
-                <span
-                  className={`border px-2 py-0.5 font-mono text-[0.58rem] uppercase tracking-[0.16em] ${
-                    p.status === "Live" ? "border-good/40 text-good" : "border-amber/40 text-amber"
-                  }`}
-                >
-                  {p.status}
-                </span>
+                
               </div>
               <h2 className="font-display mt-5 text-xl font-semibold text-ink">{p.name}</h2>
               <p className="legend mt-1.5">{p.category}</p>

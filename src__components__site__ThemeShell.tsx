@@ -181,7 +181,6 @@ export function SiteFooter() {
     {
       head: "Resources",
       links: [
-        { label: "Documentation", href: "/faq" },
         { label: "Case studies", href: "/case-studies" },
         { label: "Industries", href: "/industries" },
         { label: "Blog", href: "/blog" },
@@ -194,7 +193,6 @@ export function SiteFooter() {
       links: [
         { label: "Privacy Policy", href: "/privacy" },
         { label: "Terms & Conditions", href: "/terms" },
-        { label: "Security", href: "/faq" },
       ],
     },
   ];
@@ -212,12 +210,7 @@ export function SiteFooter() {
               Enterprise software, AI products, intelligent automation and scalable SaaS —
               engineered for organisations worldwide.
             </p>
-            <div className="mt-6 flex flex-wrap items-center gap-2">
-              <span className="legend">Status</span>
-              <span className="flex items-center gap-2 border border-line px-2.5 py-1.5 font-mono text-[0.62rem] uppercase tracking-[0.16em] text-good">
-                <span className="h-1.5 w-1.5 rounded-full bg-good blink" /> All systems operational
-              </span>
-            </div>
+            
           </div>
 
           <div className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5">
