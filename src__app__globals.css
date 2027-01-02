@@ -1,3 +1,4 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap");
 @import "tailwindcss";
 
 /* =========================================================================
@@ -525,3 +526,19 @@ main section:nth-of-type(even):not(.isolate) { background-image: radial-gradient
 @keyframes open-down { from { transform: translateY(-70px); opacity: 0; } }
 .split path { animation-iteration-count: 2; }
 .wave { animation: none; }
+
+/* ---------- Refined type and colour ---------- */
+:root, [data-theme] { --f-display: "Plus Jakarta Sans", system-ui, sans-serif; --f-sans: "Plus Jakarta Sans", system-ui, sans-serif; --f-mono: "Plus Jakarta Sans", system-ui, sans-serif; }
+[data-theme="light"] { --c-blue: #4b2fb3; --c-blue-soft: #5b3cc4; --c-violet: #8a6420; }
+[data-theme="dark"], [data-theme="amoled"] { --c-blue: #5b3fd1; --c-blue-soft: #c9bbf5; --c-violet: #dcbc80; --c-glow: rgba(124, 92, 230, 0.14); }
+.h-display, h1, h2, h3 { letter-spacing: -0.025em; }
+.legend { font-weight: 600; letter-spacing: 0.14em; }
+main h1 > span, .show h2 span, .glow-panel h2 span { background-image: linear-gradient(95deg, #7b5ce0, #a583d6 45%, #b8893f); }
+[data-theme="dark"] main h1 > span, [data-theme="amoled"] main h1 > span, .dark h2 span, .glow-panel h2 span { background-image: linear-gradient(95deg, #b9a6ff, #e4c9e8 50%, #e8c88a); }
+.key { font-family: var(--f-sans); font-weight: 600; letter-spacing: 0.04em; }
+.key-primary { background: linear-gradient(95deg, #4a2fbf, #6a48d6); box-shadow: 0 10px 28px -14px rgba(106, 72, 214, 0.9); }
+.xcard { padding-right: 22px; }
+.xcard .ico, .arches .ico { display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: 14px; border-radius: 14px; color: #fff; background: linear-gradient(140deg, #4a2fbf, #8a6bd8); box-shadow: inset 0 1px 0 #ffffff40; }
+.xcard > svg { position: absolute; }
+.xcard .ico svg { position: static; color: #fff; }
+.arches article { padding-top: 24px; }
