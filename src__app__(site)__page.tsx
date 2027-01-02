@@ -1,3 +1,4 @@
+import { Showcase, SplitLines } from "@/components/home/Showcase";
 import { GlowArt } from "@/components/home/GlowArt";
 import { PhotoStory } from "@/components/home/PhotoStory";
 import type { Metadata } from "next";
@@ -25,8 +26,9 @@ export default function HomePage() {
   return (
     <>
       <JsonLd data={ORG_SCHEMA} />
-      <Hero />
+      <div className="herowrap"><Hero /><SplitLines /></div>
       <GlowArt />
+      <Showcase />
       <PhotoStory />
       <HomeBody />
     </>
