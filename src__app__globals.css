@@ -542,3 +542,8 @@ main h1 > span, .show h2 span, .glow-panel h2 span { background-image: linear-gr
 .xcard > svg { position: absolute; }
 .xcard .ico svg { position: static; color: #fff; }
 .arches article { padding-top: 24px; }
+
+/* ---------- Screenshot-style artwork removed ---------- */
+.herowrap ~ .glow-panel, .herowrap ~ .show, .splitlines { display: none; }
+section.isolate > div.absolute > img { display: block; }
+section.isolate > div.absolute:first-child { background: none; }
