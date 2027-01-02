@@ -1,3 +1,4 @@
+import { TeamOrbit } from "@/components/home/Showcase";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/site/PageHeader";
@@ -114,6 +115,7 @@ export default function AboutPage() {
           description: "Enterprise software, AI and SaaS engineering company.",
         }}
       />
+      <TeamOrbit />
       <ContactBand />
     </>
   );

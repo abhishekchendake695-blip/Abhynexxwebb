@@ -1,3 +1,4 @@
+import { GlowArt } from "@/components/home/GlowArt";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/site/PageHeader";
@@ -113,6 +114,7 @@ export default function ProductsPage() {
         </Reveal>
       </Section>
 
+      <GlowArt />
       <ContactBand
         title="Deploy the suite inside your organisation."
         body="Enterprise deployments support private environments, SSO, custom DPA and negotiated AI credit pools."

@@ -1,3 +1,4 @@
+import { ConceptCards } from "@/components/home/Showcase";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { SERVICES } from "@/lib/content";
@@ -82,6 +83,7 @@ export default function ServicesPage() {
         </div>
       </Section>
 
+      <ConceptCards />
       <ContactBand
         title="Not sure which service you need?"
         body="Describe the business problem. We will map it to the smallest scope that solves it — sometimes that is a service you did not expect."

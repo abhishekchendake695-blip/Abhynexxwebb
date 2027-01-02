@@ -1,3 +1,4 @@
+import { ServiceFan } from "@/components/home/Showcase";
 import type { Metadata } from "next";
 import { PageHeader } from "@/components/site/PageHeader";
 import { Section } from "@/components/site/Section";
@@ -119,6 +120,7 @@ export default function PartnershipsPage() {
         </div>
       </section>
 
+      <ServiceFan />
       <ContactBand />
     </>
   );

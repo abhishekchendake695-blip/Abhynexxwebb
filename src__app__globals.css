@@ -517,3 +517,11 @@ main section:nth-of-type(even):not(.isolate) { background-image: radial-gradient
 .arches h3 { font-weight: 600; font-size: 1.1rem; }
 .arches p { color: #cfc8e6; font-size: 0.85rem; margin-top: 6px; }
 @media (prefers-reduced-motion: reduce) { .splitlines g, .wave { animation: none; } }
+
+/* ---------- Play once, then rest ---------- */
+.splitlines g { animation: open-up 2.4s 2.6s cubic-bezier(.2,.8,.2,1) both; }
+.splitlines .down { animation-name: open-down; }
+@keyframes open-up { from { transform: translateY(70px); opacity: 0; } }
+@keyframes open-down { from { transform: translateY(-70px); opacity: 0; } }
+.split path { animation-iteration-count: 2; }
+.wave { animation: none; }

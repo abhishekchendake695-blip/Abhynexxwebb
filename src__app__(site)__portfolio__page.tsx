@@ -1,3 +1,4 @@
+import { ProgressWave } from "@/components/home/Showcase";
 import type { Metadata } from "next";
 import Link from "next/link";
 import { PageHeader } from "@/components/site/PageHeader";
@@ -86,6 +87,7 @@ export default function PortfolioPage() {
         </div>
       </Section>
 
+      <ProgressWave />
       <ContactBand />
     </>
   );
